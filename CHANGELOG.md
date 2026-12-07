@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.2.15] - `2026-12-07`
+
+- Updated dependencies version
+
 ## [v0.2.14] - `2026-11-23`
 
 - Updated dependencies version
@@ -68,6 +72,7 @@
 - Supported custom mark (default: "x")
 - Debug Mode available via config `sensitive.New(sensitive.Config{ DebugMode: true })`
 
+[v0.2.15]: https://github.com/owlsome-official/sensitive/releases/tag/v0.2.15
 [v0.2.14]: https://github.com/owlsome-official/sensitive/releases/tag/v0.2.14
 [v0.2.13]: https://github.com/owlsome-official/sensitive/releases/tag/v0.2.13
 [v0.2.12]: https://github.com/owlsome-official/sensitive/releases/tag/v0.2.12

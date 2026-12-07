@@ -6,7 +6,7 @@ replace github.com/owlsome-official/sensitive => ../
 
 require (
 	github.com/gofiber/fiber/v2 v2.52.16
-	github.com/owlsome-official/sensitive v0.2.13
+	github.com/owlsome-official/sensitive v0.2.14
 )
 
 require (
@@ -18,6 +18,6 @@ require (
 	github.com/mattn/go-runewidth v0.0.31 // indirect
 	github.com/molecule-man/go-brrr v1.3.1 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
-	github.com/valyala/fasthttp v1.79.0 // indirect
+	github.com/valyala/fasthttp v1.81.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
